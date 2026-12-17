@@ -66,4 +66,4 @@ python src\cli.py --fixtures fixtures --fail-on high
 
 ## Author
 
-Matthew Gray (`cutterofstones`) — built for learning and job applications.
+cutterofstones
