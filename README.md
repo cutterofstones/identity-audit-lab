@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/cutterofstones/identity-audit-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/cutterofstones/identity-audit-lab/actions/workflows/ci.yml)
 
+**Why it matters:** catch MFA gaps, over-privileged guests, stale admins, and wasted licenses on an identity export — before an audit or breach review does.
+
 **Ops-style identity / access audit lab** against sanitised Contoso-style CSV exports (users, roles, groups). Severity-ranked findings, JSON output, exit codes for CI — **no real tenant**.
 
 ## When you’d use this
@@ -13,6 +15,13 @@
 | Brief responders on break-glass expectations | `docs/break-glass-notes.md` |
 
 Same habit as directory hygiene work: **export → evaluate controls → rank → act**.
+
+
+## Demo output
+
+![identity audit findings](docs/audit-findings.png)
+
+*Sanitised Contoso-style fixtures: Critical/High findings ranked for response; default fail-on Critical for CI.*
 
 ## Controls covered
 
