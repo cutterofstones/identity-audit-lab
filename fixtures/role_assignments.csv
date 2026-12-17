@@ -1,0 +1,12 @@
+assignment_id,user_id,role_name,privileged
+A001,U001,User,false
+A002,U002,User,false
+A003,U003,Global Administrator,true
+A004,U004,Global Administrator,true
+A005,U005,User,false
+A006,U006,User,false
+A007,U007,Privileged Role Administrator,true
+A008,U008,Helpdesk Administrator,true
+A009,U009,User,false
+A010,U010,Security Reader,false
+A011,U003,Privileged Authentication Administrator,true

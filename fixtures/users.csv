@@ -1,0 +1,11 @@
+user_id,upn,display_name,account_enabled,licensed,mfa_registered,last_sign_in_utc,account_type,department
+U001,ada.lovelace@contoso.lab,Ada Lovelace,true,true,true,2026-12-15T09:00:00Z,member,Engineering
+U002,grace.hopper@contoso.lab,Grace Hopper,true,true,true,2026-12-16T11:30:00Z,member,Engineering
+U003,admin.ops@contoso.lab,Ops Admin,true,true,false,2026-12-14T08:00:00Z,member,IT
+U004,breakglass01@contoso.lab,Break Glass 01,true,true,false,2025-01-01T00:00:00Z,member,IT
+U005,old.contractor@contoso.lab,Old Contractor,false,true,false,2025-06-01T00:00:00Z,member,Contractors
+U006,stale.user@contoso.lab,Stale User,true,true,true,2025-03-10T00:00:00Z,member,Sales
+U007,guest.partner@fabrikam.lab,Partner Guest,true,false,false,2026-11-01T00:00:00Z,guest,External
+U008,shared.helpdesk@contoso.lab,Helpdesk Shared,true,true,false,2026-12-10T00:00:00Z,member,IT
+U009,helpdesk.shared@contoso.lab,Helpdesk Shared,true,true,true,2026-12-12T00:00:00Z,member,IT
+U010,seg.fault@contoso.lab,Seg Fault,true,true,true,2026-12-17T01:00:00Z,member,Security

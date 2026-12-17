@@ -1,0 +1,5 @@
+group_id,group_name,member_user_ids,notes
+G001,All Staff,"U001;U002;U003;U006;U008;U009;U010",standard
+G002,IT Admins,"U003;U004;U008",privileged access group
+G003,Break Glass Accounts,"U004",emergency only
+G004,External Guests,"U007",guests
